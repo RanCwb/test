@@ -1,0 +1,49 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+  padding: 2rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  max-width: 560px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: #a0a0b0;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
+
+.response {
+  background: #1e1e2e;
+  border: 1px solid #333355;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  color: #c0c0d0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  width: 100%;
+  text-align: left;
+}
