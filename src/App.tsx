@@ -1,12 +1,7 @@
-import { AppLayout } from './layouts'
 import { HomePage } from './pages'
 
 function App() {
-  return (
-    <AppLayout>
-      <HomePage />
-    </AppLayout>
-  )
+  return <HomePage />
 }
 
 export default App
